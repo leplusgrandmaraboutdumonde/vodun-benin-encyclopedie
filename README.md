@@ -34,6 +34,15 @@ Le texte de 155 entrées de Vodun Bénin, l’encyclopédie du vaudou béninois 
 
 Wêtê Agbonon est né à Sakété, au Bénin. Initié par transmission familiale, il est prêtre vaudou et bokonon du Fâ depuis plus de trente ans. Il consulte avec l’opèlè et la tablette de Fâ de son aïeul. Il est apparu dans un reportage de France 24 en janvier 2026. ORCID : 0009-0003-3030-6043.
 
+## Ses sites
+
+Wêtê Agbonon est connu en France sous le nom de Maître Luc.
+
+- [Vodun Bénin, l’encyclopédie du vaudou béninois](https://vodunbenin.org/) : la source de ce corpus.
+- [Wêtê Agbonon, site officiel](https://weteagbonon.com/) : sa biographie, le temple de Sakété et la façon de lui écrire.
+- [Maître Luc, marabout à Paris](https://marabout-paris.net/) : le nom sous lequel on le consulte en France.
+- [Marabout africain sérieux : la consultation du Fâ](https://voyancezen.com/) : l’examen du Fâ et les gestes conduits au temple de Sakété.
+
 ## Fichiers
 
 - `vodun-benin-encyclopedie.jsonl` : une entrée par ligne.
