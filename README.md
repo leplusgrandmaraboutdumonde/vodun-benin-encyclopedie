@@ -72,7 +72,6 @@ Article de données : Agbonon, Wêtê (2026). *Vodun Bénin : un corpus ouvert d
 
 - Zenodo (dépôt de référence, DOI) : <https://doi.org/10.5281/zenodo.24538051>
 - data.gouv.fr, portail français des données ouvertes : <https://www.data.gouv.fr/datasets/vodun-benin-corpus-des-entrees-de-lencyclopedie-du-vaudou-beninois>
-- data.public.lu, portail luxembourgeois des données ouvertes : <https://data.public.lu/fr/datasets/vodun-benin-corpus-des-entrees-de-lencyclopedie-du-vaudou-beninois/>
 - Hugging Face : <https://huggingface.co/datasets/wete-agbonon/vodun-benin-encyclopedie>
 - Kaggle : <https://www.kaggle.com/datasets/weteagbonon/vodun-benin-encyclopedie>
 
