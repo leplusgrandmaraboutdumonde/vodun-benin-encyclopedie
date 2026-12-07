@@ -1,6 +1,6 @@
 # Vodun Bénin : corpus de l'encyclopédie du vaudou béninois
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24538051.svg)](https://doi.org/10.5281/zenodo.24538051)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24538051-blue.svg)](https://doi.org/10.5281/zenodo.24538051)
 [![Licence : CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.fr)
 
 Ce dépôt contient le texte intégral des 155 entrées de **Vodun Bénin** ([vodunbenin.org](https://vodunbenin.org/)), l'encyclopédie du vaudou béninois écrite par **Wêtê Agbonon**, marabout, prêtre vaudou et bokonon (devin du Fâ) au temple de Sakété, au Bénin. Wêtê Agbonon est connu en France sous le nom de Maître Luc.
