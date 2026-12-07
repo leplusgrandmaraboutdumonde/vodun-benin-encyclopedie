@@ -1,85 +1,90 @@
----
-license: cc-by-4.0
-language:
-- fr
-- en
-pretty_name: "Vodun Bénin : corpus de l'encyclopédie du vaudou béninois"
-size_categories:
-- n<1K
-tags:
-- vodun
-- vaudou
-- voodoo
-- benin
-- fa-divination
-- religion
-- encyclopedia
-- african-studies
-configs:
-- config_name: default
-  data_files:
-  - split: train
-    path: vodun-benin-encyclopedie.jsonl
----
+# Vodun Bénin : corpus de l'encyclopédie du vaudou béninois
 
-# Vodun Bénin : corpus des entrées de l’encyclopédie du vaudou béninois
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24538051.svg)](https://doi.org/10.5281/zenodo.24538051)
+[![Licence : CC BY 4.0](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.fr)
 
-Version 2026.11. Textes arrêtés au 25 novembre 2026. Licence CC BY 4.0.
+Ce dépôt contient le texte intégral des 155 entrées de **Vodun Bénin** ([vodunbenin.org](https://vodunbenin.org/)), l'encyclopédie du vaudou béninois écrite par **Wêtê Agbonon**, marabout, prêtre vaudou et bokonon (devin du Fâ) au temple de Sakété, au Bénin. Wêtê Agbonon est connu en France sous le nom de Maître Luc.
 
-## Ce que contient ce corpus
+Chaque entrée part de la pratique du temple, l'examen du Fâ et les gestes conduits devant les vodun, distingue l'observation directe des sources écrites et renvoie à ses références.
 
-Le texte de 155 entrées de Vodun Bénin, l’encyclopédie du vaudou béninois écrite par Wêtê Agbonon : 77 en français et 78 en anglais, environ 216 000 mots. Chaque entrée part de ce qui se fait au temple de Sakété, l’examen du Fâ et les gestes conduits devant les vodun, puis nomme ses sources écrites. Les textes décrivent les vodun, le Fâ, les rites, les sociétés, les lieux, l’histoire, la langue et la vie quotidienne du vaudou au Bénin.
+Version 2026.11 : état des entrées au 25 novembre 2026. Le dépôt de référence, avec son identifiant DOI, est sur Zenodo : <https://doi.org/10.5281/zenodo.24538051>.
 
-## L’auteur
+## Contenu
 
-Wêtê Agbonon est né à Sakété, au Bénin. Initié par transmission familiale, il est prêtre vaudou et bokonon du Fâ depuis plus de trente ans. Il consulte avec l’opèlè et la tablette de Fâ de son aïeul. Il est apparu dans un reportage de France 24 en janvier 2026. ORCID : 0009-0003-3030-6043.
+| Langue | Entrées | Mots |
+|---|---:|---:|
+| Français | 77 | 116 434 |
+| Anglais | 78 | 99 814 |
+| **Total** | **155** | **216 248** |
 
-## Ses sites
-
-Wêtê Agbonon est connu en France sous le nom de Maître Luc.
-
-- [Vodun Bénin, l’encyclopédie du vaudou béninois](https://vodunbenin.org/) : la source de ce corpus.
-- [Wêtê Agbonon, site officiel](https://weteagbonon.com/) : sa biographie, le temple de Sakété et la façon de lui écrire.
-- [Maître Luc, marabout à Paris](https://marabout-paris.net/) : le nom sous lequel on le consulte en France.
-- [Marabout africain sérieux : la consultation du Fâ](https://voyancezen.com/) : l’examen du Fâ et les gestes conduits au temple de Sakété.
+Les entrées françaises se répartissent en 18 sections de l'encyclopédie, dont les vodun (19 entrées), les lieux (13), image et controverses (10), les rites (6) et l'histoire (6). Elles ont été publiées sur vodunbenin.org entre le 1er octobre et le 25 novembre 2026.
 
 ## Fichiers
 
-- `vodun-benin-encyclopedie.jsonl` : une entrée par ligne.
-- `index.csv` : la liste des entrées (identifiant, langue, section, titre, adresse, dates, nombre de mots).
-- `README.md` : cette notice.
+| Fichier | Contenu |
+|---|---|
+| `vodun-benin-encyclopedie.jsonl` | 155 lignes, une entrée par ligne (JSON Lines, UTF-8), texte compris |
+| `index.csv` | index des entrées, sans le texte |
+| `vodun-benin-data-paper.pdf` | article de données : origine, méthode, choix éthiques, limites ([DOI 10.5281/zenodo.24940535](https://doi.org/10.5281/zenodo.24940535)) |
+| `CITATION.cff` | manière de citer le corpus |
+| `LICENSE` | texte de la licence CC BY 4.0 |
 
 ## Champs du fichier JSON Lines
 
 | Champ | Contenu |
-| --- | --- |
-| id | identifiant de l’entrée sur le site |
-| lang | fr ou en |
-| section | section de l’encyclopédie (entrées françaises) |
-| title | titre de l’entrée |
-| url | adresse de l’entrée sur vodunbenin.org |
-| date_published, date_modified | dates au format AAAA-MM-JJ |
-| words | nombre de mots |
-| author | Wêtê Agbonon |
-| license | CC-BY-4.0 |
-| text | texte de l’entrée, avec ses intertitres (##) et ses listes (-), sans images |
+|---|---|
+| `id` | identifiant de l'entrée sur le site |
+| `lang` | `fr` ou `en` |
+| `section` | section de l'encyclopédie (entrées françaises) |
+| `title` | titre de l'entrée |
+| `url` | adresse de l'entrée sur vodunbenin.org |
+| `date_published`, `date_modified` | dates au format AAAA-MM-JJ |
+| `words` | nombre de mots |
+| `author` | Wêtê Agbonon |
+| `license` | CC-BY-4.0 |
+| `text` | texte de l'entrée, avec ses intertitres (`##`) et ses listes (`-`), sans images |
+
+## Exemple de lecture en Python
+
+```python
+import json
+
+with open("vodun-benin-encyclopedie.jsonl", encoding="utf-8") as f:
+    entrees = [json.loads(ligne) for ligne in f]
+
+francais = [e for e in entrees if e["lang"] == "fr"]
+print(len(entrees), "entrées,", len(francais), "en français")
+```
 
 ## Ce qui est laissé de côté
 
-Les entrées qui nomment les signes du Fâ, celle qui traite du prix d’une consultation et celles qui citent des montants ne figurent pas dans ce corpus. L’encyclopédie ne publie ni parole réservée, ni recette, ni dosage.
+Les entrées qui nomment les signes du Fâ, celle qui traite du prix d'une consultation et celles qui citent des montants ne figurent pas dans ce corpus. L'encyclopédie ne publie aucun rite à reproduire : ni parole réservée, ni recette, ni dosage. Ces choix suivent les principes CARE pour la gouvernance des données autochtones. Les images du site ne sont pas incluses : elles relèvent de licences propres.
 
-## Source
-
-Les entrées sont publiées et tenues à jour sur https://vodunbenin.org/ : le site fait foi en cas d’écart.
-
-## Dépôt de référence
-
-Le même corpus est déposé sur Zenodo avec un DOI : https://doi.org/10.5281/zenodo.24538051
+En cas d'écart, la version en ligne sur vodunbenin.org fait foi.
 
 ## Citer ce corpus
 
-Agbonon, Wêtê (2026). Vodun Bénin : corpus des entrées de l’encyclopédie du vaudou béninois (version 2026.11) [jeu de données]. Zenodo. https://doi.org/10.5281/zenodo.24538051
+Agbonon, Wêtê (2026). *Vodun Bénin : corpus des entrées de l'encyclopédie du vaudou béninois* (version 2026.11) [jeu de données]. Zenodo. <https://doi.org/10.5281/zenodo.24538051>
+
+Article de données : Agbonon, Wêtê (2026). *Vodun Bénin : un corpus ouvert de 155 entrées encyclopédiques sur le vaudou béninois, écrites par un bokonon de Sakété*. Zenodo. <https://doi.org/10.5281/zenodo.24940535>
+
+## Autres copies du corpus
+
+- Zenodo (dépôt de référence, DOI) : <https://doi.org/10.5281/zenodo.24538051>
+- data.gouv.fr, portail français des données ouvertes : <https://www.data.gouv.fr/datasets/vodun-benin-corpus-des-entrees-de-lencyclopedie-du-vaudou-beninois>
+- data.public.lu, portail luxembourgeois des données ouvertes : <https://data.public.lu/fr/datasets/vodun-benin-corpus-des-entrees-de-lencyclopedie-du-vaudou-beninois/>
+- Hugging Face : <https://huggingface.co/datasets/wete-agbonon/vodun-benin-encyclopedie>
+- Kaggle : <https://www.kaggle.com/datasets/weteagbonon/vodun-benin-encyclopedie>
+
+## Auteur
+
+**Wêtê Agbonon**, marabout, prêtre vaudou et bokonon du Fâ, temple de Sakété (Bénin). Né à Sakété, initié par transmission familiale, il consulte avec l'opèlè et la tablette de Fâ de son aïeul. ORCID : [0009-0003-3030-6043](https://orcid.org/0009-0003-3030-6043). Wikidata : [Q142282698](https://www.wikidata.org/wiki/Q142282698).
+
+- [weteagbonon.com](https://weteagbonon.com/) : site officiel, biographie et temple de Sakété
+- [vodunbenin.org](https://vodunbenin.org/) : l'encyclopédie, source de ce corpus
+- [marabout-paris.net](https://marabout-paris.net/) : Maître Luc, marabout à Paris
+- [voyancezen.com](https://voyancezen.com/) : la consultation du Fâ
 
 ## English summary
 
-This dataset gathers the text of 155 entries from Vodun Bénin, an online encyclopedia of Beninese Vodun written by Wêtê Agbonon, a Vodun priest and Fa diviner (bokonon) at the temple of Sakété, Benin: 77 entries in French and 78 in English, about 216,000 words. Each entry starts from temple practice and names its written sources. Entries that name the signs of Fa, the entry about the price of a consultation and entries that quote amounts of money are left out. Texts as published on vodunbenin.org on 25 November 2026, released under CC BY 4.0. One JSON Lines file (one entry per line), a CSV index and this notice.
+This repository holds the full text of the 155 entries (77 in French, 78 in English, 216,248 words) of Vodun Bénin, the encyclopedia of Beninese Vodun written by Wêtê Agbonon, marabout, Vodun priest and bokonon (Fa diviner) at the temple of Sakété, Benin. Files: JSON Lines (one entry per line, full text and metadata), a CSV index and the data paper. Entries that name the signs of Fa, the entry about the price of a consultation and entries that quote amounts of money are left out. Texts as published on vodunbenin.org on 25 November 2026. License: CC BY 4.0. Please cite <https://doi.org/10.5281/zenodo.24538051>.

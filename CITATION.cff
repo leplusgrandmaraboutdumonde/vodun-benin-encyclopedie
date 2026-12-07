@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce corpus, merci de le citer ainsi. If you use this corpus, please cite it as below."
+type: dataset
+title: "Vodun Bénin : corpus des entrées de l'encyclopédie du vaudou béninois"
+version: "2026.11"
+date-released: 2026-11-25
+doi: 10.5281/zenodo.24538051
+license: CC-BY-4.0
+url: "https://vodunbenin.org/"
+repository: "https://doi.org/10.5281/zenodo.24538051"
+authors:
+  - family-names: Agbonon
+    given-names: Wêtê
+    orcid: "https://orcid.org/0009-0003-3030-6043"
+    affiliation: "Temple vaudou de Sakété, Bénin"
+    website: "https://weteagbonon.com/"
+abstract: >-
+  Texte intégral des 155 entrées (77 en français, 78 en anglais, 216 248 mots)
+  de Vodun Bénin, l'encyclopédie du vaudou béninois écrite par Wêtê Agbonon,
+  marabout, prêtre vaudou et bokonon (devin du Fâ) au temple de Sakété, au Bénin.
+  État des entrées au 25 novembre 2026.
+keywords:
+  - vodun
+  - vaudou
+  - voodoo
+  - Bénin
+  - Fâ
+  - bokonon
+  - corpus
+  - encyclopédie
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24538051
+    description: "Corpus, dépôt de référence sur Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24940535
+    description: "Article de données (data paper)"
+  - type: url
+    value: "https://huggingface.co/datasets/wete-agbonon/vodun-benin-encyclopedie"
+    description: "Copie sur Hugging Face"
